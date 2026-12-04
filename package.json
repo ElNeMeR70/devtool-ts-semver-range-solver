@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-semver-range-solver",
+  "version": "1.0.0",
+  "description": "SemVer Caret/Tilde Constraint Solver CLI",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-semver-range-solver": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-semver-range-solver"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
